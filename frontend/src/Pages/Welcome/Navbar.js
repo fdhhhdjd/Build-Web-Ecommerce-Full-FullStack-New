@@ -29,7 +29,7 @@ const Navbar = () => {
             </li>
             <li>
               <button className="link-btn">
-                <a href="https://profile-forme.surge.sh/" target="_blank">
+                <a href="https://codewebkhongkho.com/" target="_blank">
                   Profile
                 </a>
               </button>
